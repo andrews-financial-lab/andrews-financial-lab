@@ -1,16 +1,33 @@
-## Hi there 👋
+# Andrews Financial Lab
 
-<!--
-**andrews-financial-lab/andrews-financial-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Financial Markets · Research · Artificial Intelligence**
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Financial advisor with a strong interest in financial market research, quantitative methods, technical analysis and human–AI collaboration.
+
+## Research areas
+
+| Financial Research | Technology & AI |
+| --- | --- |
+| Technical Analysis | TradingView |
+| Fundamental Analysis | Pine Script |
+| Quantitative Research | Python |
+| Predictive Power | AI Agents |
+| Portfolio Management | Backtesting |
+| Behavioral Finance | Human–AI Collaboration |
+
+## Research philosophy
+
+- Evidence over assumptions.
+- Validation over conviction.
+- Collaboration over competition.
+- Knowledge over noise.
+
+## Open to collaboration
+
+Interested in connecting with researchers, developers and financial professionals exploring the intersection of financial markets and artificial intelligence.
+
+---
+
+Greece · Independent Financial Research
